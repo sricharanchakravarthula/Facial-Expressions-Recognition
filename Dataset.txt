@@ -1,0 +1,4 @@
+Dataset Link:
+https://github.com/RohithMacharla11/Facial-Expressions-Recognition/tree/main/data
+
+This Facial Expression Recognition dataset contains images of human faces labeled with corresponding emotions, such as happiness, sadness, anger, surprise, and neutrality. It is used to train and evaluate models that classify facial expressions. The dataset typically includes a variety of face images captured under different conditions and is organized into training, validation, and test sets. It is widely applied in emotion recognition systems, human-computer interaction, and behavioral analysis.
